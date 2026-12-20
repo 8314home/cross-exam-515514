@@ -9,6 +9,8 @@ Steps 1 and 2 of the step-by-step build are single scripts. Steps 3 to 8 are the
 
 ## Run them (needs Docker, the image from `make up` or `make setup && make up`, a key in `.env`, and the demo papers)
 
+## A dummy comment to trigger build
+
 Load the fixed demo papers first (see `demo-data/README.md`): `make demo-fixed`.
 
 ```bash
